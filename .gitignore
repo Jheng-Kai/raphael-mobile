@@ -1,0 +1,21 @@
+# Build output
+/build/
+/rust/target/
+/lib/l10n/app_localizations*.dart
+/tool/node_modules/
+.dart_tool/
+.flutter-plugins-dependencies
+__pycache__/
+*.log
+
+# Secrets
+.env
+.env.*
+*.key
+
+# Editors and systems
+/.idea/
+/.vscode/
+*.iml
+.DS_Store
+/.claude/settings.local.json

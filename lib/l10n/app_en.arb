@@ -1,0 +1,784 @@
+{
+  "@@locale": "en",
+  "raphael": "Raphael",
+  "settings": "Settings",
+  "search": "Search",
+  "add": "Add",
+  "back": "Back",
+  "more": "More",
+  "cancel": "Cancel",
+  "close": "Close",
+  "retry": "Try again",
+  "connected": "Connected",
+  "connecting": "Connecting…",
+  "unread": "New messages",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "discard": "Discard",
+  "you": "You",
+  "queued": "Queued",
+  "from": "From",
+  "to": "To",
+  "cc": "Cc",
+  "skipped": "Skipped",
+  "approvalNeeded": "Approval needed",
+  "reasonUnknown": "The cause is unknown. Keep this conversation and try once more; report the problem if it continues.",
+  "compacted": "Earlier conversation summarized to make room; the full record is kept",
+  "webSearch": "Web search",
+  "readTool": "{p0}: read",
+  "@readTool": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "timeout": "No response",
+  "signIn": "Sign in",
+  "taskFailed": "Didn't finish",
+  "network": "Can't reach the service",
+  "agentCmdCopy": "Copy text",
+  "agentCmdLock": "Lock screen",
+  "agentCmdNext": "Next track",
+  "agentCmdOpen": "Open",
+  "agentCmdOther": "Use this PC",
+  "agentCmdPlayPause": "Play / pause",
+  "agentCmdPrevious": "Previous track",
+  "agentCmdVolumeDown": "Volume down",
+  "agentCmdVolumeMute": "Mute",
+  "agentCmdVolumeUp": "Volume up",
+  "agentComputerApps": "Computer: windows",
+  "agentComputerClick": "Computer: click",
+  "agentComputerFocus": "Computer: switch window",
+  "agentComputerKeys": "Computer: keys",
+  "agentComputerLook": "Computer: look",
+  "agentComputerOpen": "Computer: open app",
+  "agentComputerOther": "Computer: action",
+  "agentComputerScroll": "Computer: scroll",
+  "agentComputerType": "Computer: type",
+  "agentFileGone": "This file is gone. You can ask the member to send it again.",
+  "agentReasonAllowanceSpent": "This service's allowance for this tool is used up for now. Tried again when the service said.",
+  "agentReasonApprovalRequired": "Waiting for your approval in the app",
+  "agentReasonAuth": "Sign-in or credentials are not ready. Open the app in Connect apps (sidebar) and complete its connection.",
+  "agentReasonBadArguments": "Bad input",
+  "agentReasonBlocked": "Not allowed",
+  "agentReasonBudget": "Monthly limit reached",
+  "agentReasonCancelled": "Stopped",
+  "agentReasonCliStopped": "Stopped before finishing its answer",
+  "agentReasonComputerFault": "Raphael's own computer tool failed on this step, not the computer or the page. Try once more; report it if it happens again.",
+  "agentReasonCredits": "Out of credits",
+  "agentReasonDenied": "This action was not authorized. Check read/write tools and sign-in in Connect apps (sidebar). An owner denial is never retried automatically.",
+  "agentReasonForbidden": "Forbidden by a safety rule",
+  "agentReasonGone": "This tool is gone. Open its server in Connect apps (sidebar) and reload tools.",
+  "agentReasonHandoff": "Complete this sign-in, payment or administrator prompt yourself, then return to the conversation.",
+  "agentReasonInterrupted": "Interrupted by you",
+  "agentReasonMemoryRefused": "This memory edit was refused by the memory rules",
+  "agentReasonMissingSecret": "A saved credential is missing. Edit the server in Connect apps (sidebar) and restore the required passwords and settings.",
+  "agentReasonNoKey": "No key",
+  "agentReasonNotAllowed": "Not allowed",
+  "agentReasonNotFound": "An item this task needs was not found. Reselect the file, link or model; reload tools for a connected app.",
+  "agentReasonNotMade": "Not run",
+  "agentReasonPassword": "Password field",
+  "agentReasonPlanExcluded": "Not included in your plan with this service. Tried again after you reconnect it or tomorrow.",
+  "agentReasonProtocol": "The tool response is unusable. Check the URL and reload tools in Connect apps (sidebar); update the server if it still fails.",
+  "agentReasonRefusedApp": "App not allowed",
+  "agentReasonSecretStore": "Reading credential stores is refused",
+  "agentReasonToolError": "The tool did not finish. Check whether the original action completed, keep this conversation and try once more; report continued failure.",
+  "agentReasonUnreadable": "The file is there but cannot be read: it may be a folder, protected, or in use by another program.",
+  "agentReasonUrlNotSeen": "This URL was not supplied or found in a tool result",
+  "agentStepThinking": "Thinking",
+  "agentStepUnknown": "A tool it wasn't given",
+  "agentTaskInterrupted": "Interrupted",
+  "agentTaskLimit": "Hit a limit",
+  "agentToolAskMember": "Ask a colleague",
+  "agentToolFindTools": "Find tools",
+  "agentToolMap": "Map",
+  "agentToolTime": "Time",
+  "agentToolWeather": "Weather",
+  "agentToolWrite": "{p0}: change",
+  "@agentToolWrite": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "agentUnfinishedClosed": "Raphael closed before this reply was finished",
+  "agentUnfinishedConnection": "The connection to the model was lost before this reply was finished",
+  "agentUnfinishedService": "The model service returned an error before this reply was finished",
+  "cardsDenied": "Denied",
+  "composerBlockTasks": "Task list",
+  "connFormType": "Connection",
+  "eventCalendarCreated": "Added the event {p0}",
+  "@eventCalendarCreated": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "eventCalendarDeleted": "Deleted the event {p0}",
+  "@eventCalendarDeleted": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "eventCalendarUpdated": "Updated the event {p0}",
+  "@eventCalendarUpdated": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "eventCompactNothing": "Nothing to summarize yet",
+  "eventRoutineCreated": "Created the routine {p0}",
+  "@eventRoutineCreated": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "eventRoutineDeleted": "Deleted the routine {p0}",
+  "@eventRoutineDeleted": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "eventRoutineUpdated": "Updated the routine {p0}",
+  "@eventRoutineUpdated": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "formsFinance": "Finances",
+  "formsFlights": "Flights",
+  "formsHotels": "Hotels",
+  "formsProducts": "Products",
+  "formsScores": "Scores",
+  "formsShowItems": "Products, shipments and places",
+  "formsShowTrip": "Travel and events",
+  "formsStock": "Stock quotes",
+  "mailTitle": "Email draft",
+  "email": "Email",
+  "slackTitle": "Slack draft",
+  "mediaImage": "Draw images",
+  "mediaVideo": "Make videos",
+  "membersJobSetNotice": "Role set to {p0}",
+  "@membersJobSetNotice": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "membersPanelTabComputer": "Computer",
+  "membersRenamedNotice": "Renamed to {p0}",
+  "@membersRenamedNotice": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "membersRoutineLine": "Routine",
+  "membersWaitingShort": "Waiting for you",
+  "missingBadPdf": "This file could not be read as a PDF. Check the original opens correctly, export a new PDF and attach it again.",
+  "missingEncrypted": "This PDF is password protected. Unlock it on your computer, save a readable copy and attach it again.",
+  "missingNoText": "This PDF needs image recognition. Enable Settings > Tools > Services > Images and choose an image-capable model.",
+  "missingUrlRead": "This URL could not be read directly. Provide a public page or attach a downloaded file; open signed-in or restricted pages yourself.",
+  "pageKind": "Page",
+  "phonePair": "Pair a phone",
+  "roomsMeetingOpened": "Opened the meeting {p0}",
+  "@roomsMeetingOpened": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "skillsLearnedNotice": "Learned the skill {p0}",
+  "@skillsLearnedNotice": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "skillsUpdatedNotice": "Updated the skill {p0}",
+  "@skillsUpdatedNotice": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "speechOutput": "Speech output",
+  "statusGroupDone": "Finished",
+  "vaultTitle": "Vault",
+  "workAppUse": "Used {p0}",
+  "@workAppUse": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "workColleague": "Asked a colleague",
+  "workComputer": "Used the computer",
+  "workThinking": "Thinking",
+  "working": "Working",
+  "ask": "Ask {p0}",
+  "@ask": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "send": "Send",
+  "stop": "Stop",
+  "newMessages": "New messages: {p0}",
+  "@newMessages": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "skip": "Skip",
+  "ownAnswer": "Type your own answer",
+  "allow": "Allow",
+  "deny": "Deny",
+  "copy": "Copy",
+  "reply": "Reply",
+  "files": "Files",
+  "language": "Interface language",
+  "appearance": "Appearance",
+  "system": "Follow system",
+  "light": "Light",
+  "dark": "Dark",
+  "version": "Version",
+  "subject": "Subject",
+  "message": "Message",
+  "emptyFile": "This file is empty",
+  "attach": "Attach a file",
+  "tooLarge": "The file is too large",
+  "allowed": "Allowed once",
+  "expired": "Expired",
+  "cancelled": "Cancelled",
+  "draftDiscarded": "Discarded",
+  "sentTo": "Sent to {p0}",
+  "@sentTo": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "react": "Add reaction",
+  "reactions": "Reactions",
+  "emojiMore": "More emoji",
+  "latest": "Jump to latest",
+  "all": "All",
+  "people": "Members",
+  "filter": "Filter",
+  "messages": "Messages",
+  "scanCode": "Scan code",
+  "pasteCode": "Paste code",
+  "scanAgain": "Scan again",
+  "expiredCode": "This code has expired",
+  "usedCode": "This code has already been used",
+  "updateToConnect": "Update Raphael to connect",
+  "waitingForApproval": "Approve on your computer",
+  "offline": "Your computer is offline",
+  "openOnComputer": "Open on your computer",
+  "camera": "Camera",
+  "photos": "Photos",
+  "unpair": "Unpair",
+  "confirmUnpair": "Unpair this phone from your computer?",
+  "haptics": "Haptics",
+  "licenses": "Licenses",
+  "agentThisPc": "This PC",
+  "approvalAction": "Action",
+  "approvalAmount": "Amount",
+  "approvalBatch": "make {p0} changes",
+  "@approvalBatch": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalCard": "Card",
+  "approvalChange": "Change",
+  "approvalChangeSettings": "make a change",
+  "approvalChanges": "Changes",
+  "approvalComputer": "use the computer",
+  "approvalConnections": "Connections",
+  "approvalContent": "Content",
+  "approvalCreateMember": "create the member {p0}",
+  "@approvalCreateMember": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalDate": "Date",
+  "approvalDelete": "Deletes files",
+  "approvalDescription": "Description",
+  "approvalDescriptor": "use the changed tool {p0} in {p1}",
+  "@approvalDescriptor": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalDesktop": "Desktop",
+  "approvalEdit": "edit {p0}",
+  "@approvalEdit": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalFind": "search {p0}",
+  "@approvalFind": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalFlights": "look up flights on {p0}",
+  "@approvalFlights": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalGroups": "Groups",
+  "approvalHotels": "look up hotels on {p0}",
+  "@approvalHotels": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalIrreversible": "This can’t be undone",
+  "approvalMemberComputer": "{p0}’s computer",
+  "@approvalMemberComputer": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalMemberData": "Conversations, memories, routines and files",
+  "approvalMembers": "Members",
+  "approvalMultiple": "{p0} ({p1} in total)",
+  "@approvalMultiple": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalNew": "Replacement",
+  "approvalNotShown": "Not shown",
+  "approvalOld": "Original",
+  "approvalOpen": "open {p0}",
+  "@approvalOpen": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalOutside": "Sends content outside this conversation",
+  "approvalPath": "Path",
+  "approvalPayment": "fill in payment details on {p0}",
+  "@approvalPayment": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalQuery": "Search",
+  "approvalRead": "read {p0}",
+  "@approvalRead": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalReadPage": "read pages on {p0}",
+  "@approvalReadPage": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalRemoveFile": "delete {p0}",
+  "@approvalRemoveFile": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalRemoveMany": "permanently delete {p0} members",
+  "@approvalRemoveMany": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalRemoveMember": "permanently delete the member {p0}",
+  "@approvalRemoveMember": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalRemoveWarning": "Deletion can’t be undone",
+  "approvalRemoves": "Deletes",
+  "approvalReplace": "Replaces the existing file with the same name",
+  "approvalReplaceDesktop": "Replaces the file with the same name on the desktop",
+  "approvalRequest": "Request",
+  "approvalRun": "run “{p0}” in {p1}",
+  "@approvalRun": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalRunCommand": "run a command",
+  "approvalSave": "save {p0}",
+  "@approvalSave": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalSays": "{p0}: {p1}",
+  "@approvalSays": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalSearch": "search the web for {p0}",
+  "@approvalSearch": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalSecurity": "Changes sign-in or security settings",
+  "approvalShared": "Sends",
+  "approvalTargets": "Names",
+  "approvalTitle": "Title",
+  "approvalUpdateMember": "change the settings of the member {p0}",
+  "@approvalUpdateMember": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalUse": "use {p0}",
+  "@approvalUse": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalWants": "{p0} wants to {p1}",
+  "@approvalWants": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "approvalWeb": "Web",
+  "cardPcTitle": "Computer",
+  "cardsConnectedApps": "connected apps",
+  "cardsShow": "Show details",
+  "cardsThread": "Thread",
+  "cardsUseApp": "{p0} wants to use {p1}",
+  "@cardsUseApp": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "cardsWorkspace": "Workspace",
+  "chatQuoted": "“{p0}”",
+  "@chatQuoted": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "chooserEffort": "Reasoning effort",
+  "chooserFavorites": "Favorites",
+  "completionSkills": "Skills",
+  "connAccount": "Account",
+  "connFormCommand": "Command",
+  "connFormUrl": "Address",
+  "dataRetention": "Keep dictation history",
+  "formsBoard": "Tasks",
+  "membersName": "Name",
+  "membersPersonality": "Personality",
+  "membersRoutines": "Routines",
+  "servicesPdf": "PDFs",
+  "servicesRead": "Read web pages",
+  "servicesSearch": "Web search",
+  "servicesVision": "Images",
+  "settings031": "Speech to text",
+  "settings035": "Text cleanup",
+  "settingsOwnerSection": "About you",
+  "speechModel": "Model",
+  "transcriptionTitle": "Languages you speak",
+  "vaultCard": "Payment cards",
+  "vaultCardNotice": "You approve every use and complete the final payment or submission.",
+  "save": "Save",
+  "role": "Role",
+  "instructions": "Instructions",
+  "pin": "Pin",
+  "unpin": "Unpin",
+  "hide": "Hide",
+  "resetLook": "Reset to default",
+  "portrait": "Change picture",
+  "noRoutines": "No routines yet",
+  "noFiles": "No files yet",
+  "enabled": "Enabled",
+  "daily": "Every day",
+  "weekdays": "On weekdays",
+  "timeOfDay": "When",
+  "none": "None",
+  "deleteMember": "Delete",
+  "runError": "Something went wrong",
+  "runNow": "Run now",
+  "addRoutine": "Add routine",
+  "deleteOnComputer": "Delete this member on your computer",
+  "groupName": "Group chat name",
+  "groupMessage": "Message the group",
+  "participants": "Participants",
+  "changePeople": "Change participants",
+  "newGroup": "New group chat",
+  "groupDeleted": "This group was deleted",
+  "noMatch": "No matches",
+  "newMember": "New teammate",
+  "create": "Create",
+  "emptyMessages": "No messages",
+  "suggestCoordinator": "Coordinator",
+  "suggestCoordinatorGoal": "Help the team reach a shared goal with clear owners and deliverables.",
+  "suggestResearcher": "Researcher",
+  "suggestResearcherGoal": "Gather verifiable sources so I can make an informed decision.",
+  "suggestWriter": "Writer",
+  "suggestWriterGoal": "Turn my ideas into publishable writing for the intended audience.",
+  "suggestDeveloper": "Developer",
+  "suggestDeveloperGoal": "Deliver verified, maintainable code changes and explain the test results.",
+  "suggestPlanner": "Planner",
+  "suggestPlannerGoal": "Make important goals actionable while protecting time for focused work.",
+  "suggestAnalyst": "Analyst",
+  "suggestAnalystGoal": "Find trends and limitations in the data so I can choose the next step.",
+  "suggestEditor": "Editor",
+  "suggestEditorGoal": "Make documents clear, consistent and accurate while preserving the author's intent.",
+  "suggestInbox": "Inbox colleague",
+  "suggestInboxGoal": "Surface mail that needs my attention so important matters get timely replies.",
+  "gallery": "Start from a template",
+  "customMember": "Create my own",
+  "threadReply": "Reply in thread",
+  "replyCount": "{p0} replies",
+  "@replyCount": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "oneReply": "1 reply",
+  "markUnread": "Mark unread",
+  "newLine": "New",
+  "everyone": "everyone",
+  "dictate": "Dictate",
+  "endVoice": "Stop recording",
+  "noModel": "The speech recognition model has not finished downloading",
+  "micBlocked": "Microphone access is off",
+  "emojiSearch": "Search emoji",
+  "showLess": "Show less",
+  "saveFailed": "It could not be saved; try again",
+  "desktopOpen": "Live desktop",
+  "takeControl": "Take control",
+  "giveBack": "I'm done",
+  "desktopLost": "Computer is unavailable; try again",
+  "screenOf": "{p0}'s screen",
+  "@screenOf": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "paste": "Paste",
+  "keyboard": "Keyboard",
+  "recenter": "Center pointer",
+  "profile": "Profile",
+  "yourName": "Your name",
+  "ownerAbout": "About me",
+  "removePhoto": "Remove",
+  "timezone": "Time zone",
+  "timezoneSearch": "Search cities or time zones",
+  "automaticZone": "Auto-detect",
+  "taipei": "Taipei",
+  "prediction": "Suggest the next message",
+  "memoryBackground": "Review memory in the background",
+  "zhTwSpeech": "Traditional Chinese (Taiwan)",
+  "zhCnSpeech": "Simplified Chinese (China)",
+  "zhHkSpeech": "Traditional Chinese (Hong Kong)",
+  "yueSpeech": "Cantonese (Hong Kong)",
+  "languagesLimit": "Select up to {p0} languages. Deselect one first",
+  "@languagesLimit": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "languagesOne": "Keep at least one language selected",
+  "chooseTitle": "Choose a model",
+  "chooseUse": "Use this model",
+  "chooseOff": "{p0} is not connected",
+  "@chooseOff": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseEmpty": "No models available",
+  "chooseNone": "Off",
+  "chooseMinimal": "Minimal",
+  "chooseLow": "Low",
+  "chooseMedium": "Medium",
+  "chooseHigh": "High",
+  "chooseXhigh": "Extra high",
+  "chooseMax": "Maximum",
+  "chooseUltra": "Ultra",
+  "choosePersistent": "Persistent mode",
+  "formatUnavailable": "This model does not support the required answer format. Choose an available model in the list.",
+  "tasksIdeas": "Ideas",
+  "tasksTasks": "Tasks",
+  "tasksBusy": "In progress",
+  "tasksNeeds": "Needs you",
+  "tasksDone": "Done",
+  "tasksReview": "Ready for you",
+  "tasksCount": "{p0}/{p1}",
+  "@tasksCount": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      },
+      "p1": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksStepRunning": "Working on it",
+  "tasksStepWaiting": "Waiting for your decision",
+  "tasksFieldname": "Name",
+  "tasksFieldrole": "Role",
+  "tasksFieldinstructions": "How it works",
+  "tasksFieldgroup": "Group",
+  "tasksFieldtools": "Tools",
+  "tasksFieldroutine": "Routine",
+  "tasksFieldlimits": "Limits",
+  "tasksCreate": "Create",
+  "tasksDecline": "Do not create",
+  "tasksStuckTitle": "This step is stuck",
+  "tasksAssign": "Give to {p0}",
+  "@tasksAssign": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksTried": "tried",
+  "tasksElsewhere": "{p0} is waiting for your reply in its own conversation",
+  "@tasksElsewhere": {
+    "placeholders": {
+      "p0": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksOpenChat": "Open conversation",
+  "tasksIdeasEmpty": "No new ideas right now",
+  "tasksTasksEmpty": "No tasks yet",
+  "tasksNewMember": "Needs a new slime",
+  "tasksDismiss": "Not interested",
+  "tasksStart": "Start",
+  "tasksLike": "I like ideas like this",
+  "tasksSkip": "Skip",
+  "tasksFinish": "Done",
+  "tasksReplyTask": "Reply to this task",
+  "reasonJson": "Can't reply in the JSON format Raphael needs",
+  "reasonReasoning": "Always reasons first, which is too slow",
+  "reasonReasoningSetting": "Doesn't accept the setting that turns reasoning off",
+  "reasonMaxTokens": "Can't limit the length of its reply",
+  "reasonImages": "Can't read images",
+  "reasonOther": "Can't be used here",
+  "skillsCommands": "Skills & commands",
+  "noSkills": "No skills yet",
+  "sideChat": "Side chat",
+  "askSide": "Ask in side chat",
+  "sending": "Sending…",
+  "sendUnknown": "Check whether the message was sent. If it was not, edit the draft before sending again."
+}

@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "typescript-6": "npm:@typescript/typescript6@6.0.2"
+  }
+}
