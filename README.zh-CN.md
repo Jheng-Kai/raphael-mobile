@@ -15,8 +15,8 @@
 
 ## 构建
 
-需要 [Flutter 3.47.1](https://docs.flutter.dev/install)、[rustup](https://rustup.rs) 和 Node.js 22。构建 Android 版还需要
-Android Studio，构建 iPhone 版则需要装有 Xcode 26 的 Mac。
+需要 [Flutter 3.47.1](https://docs.flutter.dev/install)、[rustup](https://rustup.rs)、Node.js 22 和 Python 3.12 以上。
+构建 Android 版还需要 Android Studio，构建 iPhone 版则需要装有 Xcode 26 的 Mac。
 
 ```sh
 git config core.hooksPath .githooks

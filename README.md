@@ -16,8 +16,8 @@ to it directly, sealed end to end. There is no account and no server that stores
 
 ## Build it
 
-You need [Flutter 3.47.1](https://docs.flutter.dev/install), [rustup](https://rustup.rs) and Node.js 22, with Android
-Studio for Android or a Mac with Xcode 26 for iPhone.
+You need [Flutter 3.47.1](https://docs.flutter.dev/install), [rustup](https://rustup.rs), Node.js 22 and Python 3.12
+or newer, with Android Studio for Android or a Mac with Xcode 26 for iPhone.
 
 ```sh
 git config core.hooksPath .githooks
