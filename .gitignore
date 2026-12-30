@@ -16,6 +16,7 @@ __pycache__/
 # Editors and systems
 /.idea/
 /.vscode/
+/.worktrees/
 *.iml
 .DS_Store
 /.claude/settings.local.json
