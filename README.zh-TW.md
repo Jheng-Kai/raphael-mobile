@@ -8,10 +8,15 @@
 
 [English](README.md) &nbsp;·&nbsp; 繁體中文 &nbsp;·&nbsp; [简体中文](README.zh-CN.md)
 
+[![CI](https://github.com/Jheng-Kai/raphael-mobile/actions/workflows/ci.yml/badge.svg)](https://github.com/Jheng-Kai/raphael-mobile/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-MIT-22a06b)](LICENSE)
+
 </div>
 
 這是 [Raphael](https://github.com/Jheng-Kai/Raphael) 的 iPhone 和 Android 手機版。你可以和成員聊天、回答他們的問題、
 查看工作進度，也能看到他們正在操作的畫面。工作都在你的電腦上進行，手機直接連到電腦，全程加密。不需要帳號，也沒有伺服器保存你的訊息。
+
+目前還沒有上架，也需要支援手機配對的電腦版，那個版本還沒推出。
 
 ## 建置
 
@@ -46,3 +51,9 @@ node tool/verify.mjs ios
 
 [AGENTS.md](AGENTS.md) 說明如何修改，[架構](.agents/product/ARCHITECTURE.md)說明 app 的組成，
 [產品規則](.agents/product/RULES.md)列出它必須遵守的事。
+
+## 參與貢獻與授權
+
+回報問題和 pull request 的做法在 [CONTRIBUTING.md](CONTRIBUTING.md)，安全漏洞請依 [SECURITY.md](SECURITY.md) 私下回報（皆為英文）。
+Raphael 以 [MIT 授權](LICENSE)釋出，圖示來自 [Lucide](assets/licenses/lucide.txt)。電腦版的
+[聲明](https://github.com/Jheng-Kai/Raphael/blob/main/README.zh-TW.md#聲明)同樣適用於手機版。

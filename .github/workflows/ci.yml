@@ -3,11 +3,6 @@ name: CI
 on:
   pull_request:
   workflow_dispatch:
-    inputs:
-      ios:
-        description: Also build for iPhone and run the simulator journey
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -22,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: ${{ fromJSON(inputs.ios && '["checks","android","ios"]' || '["checks","android"]') }}
+        suite: [checks, android, ios]
     runs-on: ${{ matrix.suite == 'ios' && 'macos-26' || 'ubuntu-24.04' }}
     timeout-minutes: 45
     env:
