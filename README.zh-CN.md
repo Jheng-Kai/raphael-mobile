@@ -8,15 +8,20 @@
 
 [English](README.md) &nbsp;·&nbsp; [繁體中文](README.zh-TW.md) &nbsp;·&nbsp; 简体中文
 
+[![CI](https://github.com/Jheng-Kai/raphael-mobile/actions/workflows/ci.yml/badge.svg)](https://github.com/Jheng-Kai/raphael-mobile/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-MIT-22a06b)](LICENSE)
+
 </div>
 
 这是 [Raphael](https://github.com/Jheng-Kai/Raphael) 的 iPhone 和 Android 手机版。你可以和成员聊天、回答他们的问题、
 查看工作进度，也能看到他们正在操作的画面。工作都在你的电脑上进行，手机直接连接电脑，全程加密。不需要账号，也没有服务器保存你的消息。
 
+目前还没有上架，也需要支持手机配对的电脑版，该版本尚未推出。
+
 ## 构建
 
-需要 [Flutter 3.47.1](https://docs.flutter.dev/install)、[rustup](https://rustup.rs) 和 Node.js 22。构建 Android 版还需要
-Android Studio，构建 iPhone 版则需要装有 Xcode 26 的 Mac。
+需要 [Flutter 3.47.1](https://docs.flutter.dev/install)、[rustup](https://rustup.rs)、Node.js 22 和 Python 3.12 以上。
+构建 Android 版还需要 Android Studio，构建 iPhone 版则需要装有 Xcode 26 的 Mac。
 
 ```sh
 git config core.hooksPath .githooks
@@ -46,3 +51,9 @@ node tool/verify.mjs ios
 
 [AGENTS.md](AGENTS.md) 说明如何修改，[架构](.agents/product/ARCHITECTURE.md)说明 app 的组成，
 [产品规则](.agents/product/RULES.md)列出它必须遵守的事。
+
+## 参与贡献与许可
+
+报告问题和 pull request 的做法在 [CONTRIBUTING.md](CONTRIBUTING.md)，安全漏洞请按 [SECURITY.md](SECURITY.md) 私下报告（均为英文）。
+Raphael 以 [MIT 许可证](LICENSE)发布，图标来自 [Lucide](assets/licenses/lucide.txt)。电脑版的
+[声明](https://github.com/Jheng-Kai/Raphael/blob/main/README.zh-CN.md#声明)同样适用于手机版。

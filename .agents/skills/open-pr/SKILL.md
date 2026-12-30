@@ -5,9 +5,9 @@ description: Publish work to this repository - review, commit, bring the branch 
 
 # open-pr
 
-A commit message, a pull request, a comment and every added line are written as if anyone could read them: history
-stays when a repository changes hands or opens up, and an edited body keeps its earlier versions. The text is right
-the first time, and `tool/desktop/publish-check.mjs` checks it before it leaves (see Guards).
+This repository is public. A commit message, a pull request, a comment and every added line can be read by anyone, for
+good: history stays, and an edited body keeps its earlier versions. The text is right the first time, and
+`tool/desktop/publish-check.mjs` checks it before it leaves (see Guards).
 
 ## What public text holds
 
@@ -56,10 +56,8 @@ the first time, and `tool/desktop/publish-check.mjs` checks it before it leaves 
    repository, run `node tool/desktop/publish-check.mjs --text <file>`, then
    `gh pr create --base main --title "<title>" --body-file <file>`. Check the stored title with
    `gh pr view <number> --json title --jq .title`: inside double quotes a shell drops `$name`, backticks and `"`.
-8. **CI.** Record the head: `gh pr view <number> --json headRefOid --jq .headRefOid`. The iPhone build runs only by
-   hand, because its minutes are scarce: `gh workflow run ci.yml --ref <branch> -f ios=true`, or
-   `node tool/verify.mjs ios` on a Mac. A red check is read with `gh run view <run id> --log-failed`, fixed on the
-   branch, pushed, and watched again.
+8. **CI.** Record the head: `gh pr view <number> --json headRefOid --jq .headRefOid`. A red check is
+   read with `gh run view <run id> --log-failed`, fixed on the branch, pushed, and watched again.
 9. **Merge** only when every check is green on the recorded head:
    `gh pr merge <number> --merge --match-head-commit <head>`.
 10. **Clean up** from the main checkout: `git worktree remove .worktrees/<name>`, `git branch -D <branch>` and

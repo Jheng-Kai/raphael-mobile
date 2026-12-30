@@ -8,8 +8,8 @@ The phone app is a thin client of the owner's own computer. The computer's half 
   pull request.
 - Code carries no comments and no docstrings, only tool directives and license notices: names, tests and the
   product rules say what it does. A known limit is named in the pull request.
-- Write as if this repository were public. Commit messages, pull requests and every added line describe the product
-  and the change only, never the conversation a change came from or anyone's machine, accounts or data. Follow
+- This repository is public. Commit messages, pull requests and every added line describe the product and the change
+  only, never the conversation a change came from or anyone's machine, accounts or data. Follow
   [open-pr](.agents/skills/open-pr/SKILL.md) for every commit, push and pull request.
 - Never edit what comes from the desktop: `rust/link/`, `tool/desktop/`, `assets/`, `fonts/`, `lib/app/lucide.dart`,
   the launcher pictures and the shared words. Change it there, merge it, then run `node tool/sync.mjs <desktop checkout>`.
@@ -26,7 +26,7 @@ widget tests, and Rust formatting and lints. Add only what the change calls for:
 | The change touches | Also run |
 | --- | --- |
 | Android code, resources or Gradle | `node tool/verify.mjs android` |
-| iOS code, resources, a native package, the link or its bindings | `node tool/verify.mjs ios` on a Mac, or CI by hand with its `ios` box ticked |
+| iOS code, resources, a native package, the link or its bindings | `node tool/verify.mjs ios` on a Mac, or the `ios` job of the pull request |
 | What a person sees or touches | a test build on a phone, checked by a maintainer |
 
 A passing build or test suite alone never proves what a person sees. A pull request says which checks ran with their

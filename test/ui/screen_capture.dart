@@ -30,15 +30,15 @@ Future<void> loadPreviewAssets() async {
   final system = Platform.environment['SystemRoot'];
   final paths = {
     'Roboto': [
-      for (final weight in ['regular', 'medium', 'bold'])
-        '$kit/roboto-$weight.ttf',
+      for (final weight in ['Regular', 'Medium', 'Bold'])
+        '$kit/Roboto-$weight.ttf',
     ],
     'Lucide': ['fonts/lucide.ttf'],
-    'MaterialIcons': ['$kit/materialicons-regular.otf'],
+    'MaterialIcons': ['$kit/MaterialIcons-Regular.otf'],
     'monospace': [
       '$system/Fonts/consola.ttf',
       '/System/Library/Fonts/Menlo.ttc',
-      '$kit/roboto-regular.ttf',
+      '$kit/Roboto-Regular.ttf',
     ],
     'CJK': [
       '$system/Fonts/NotoSansTC-VF.ttf',
@@ -60,7 +60,7 @@ Future<void> loadPreviewAssets() async {
     final loader = FontLoader(entry.key);
     for (final path in entry.value) {
       final file = File(path);
-      if (!file.existsSync()) continue;
+      if (!path.startsWith(kit) && !file.existsSync()) continue;
       loader.addFont(
         Future.value(ByteData.sublistView(file.readAsBytesSync())),
       );
